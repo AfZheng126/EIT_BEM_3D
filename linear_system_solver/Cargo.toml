@@ -1,0 +1,16 @@
+[package]
+name = "linear_system_solver"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ndarray = {version = "0.15.6", features = ["rayon"]}
+libm = "0.2.11"
+ndarray-parallel = "0.9.1"
+ndarray-stats = {version = "0.5.1"}
+rayon = "1.10.0"
+structures = {path = "../structures" }
+problem_inputs = {path = "../problem_inputs" }
+fmm_3d = {path = "../fmm_3d" }
+gaussian_elimination = {path = "../gaussian_elimination" }
+num-complex = "0.4"

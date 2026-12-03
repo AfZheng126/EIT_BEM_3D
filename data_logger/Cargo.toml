@@ -1,0 +1,12 @@
+[package]
+name = "data_logger"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ndarray = {version = "0.15.6", features = ["rayon"]}
+libm = "0.2.11"
+num-complex = "0.4.6"
+csv = "1.4.0"
+problem_inputs = {path = "../problem_inputs" }
+structures = {path = "../structures" }

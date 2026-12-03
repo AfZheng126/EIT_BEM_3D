@@ -1,0 +1,27 @@
+[package]
+name = "inverse_eit"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ndarray = {version = "0.15.6", features = ["rayon"]}
+libm = "0.2.11"
+ndarray-parallel = "0.9.1"
+ndarray-stats = {version = "0.5.1"}
+rayon = "1.10.0"
+rand = "0.9.0"
+num-complex = "0.4"
+lazy_static = "1.5.0"
+structures = {path = "../structures" }
+problem_inputs = {path = "../problem_inputs" }
+analytic_integrals = {path = "../analytic_integrals" }
+quadrature_integration = {path = "../quadrature_integration" }
+cem_model = {path = "../cem_model" }
+linear_system_solver = {path = "../linear_system_solver" }
+fmm_3d = {path = "../fmm_3d" }
+mesh_generator = {path = "../mesh_generator" }
+gaussian_elimination = {path = "../gaussian_elimination" }
+data_logger = {path = "../data_logger" }
+dual_numbers = {path = "../dual_numbers" }
+fmm_ad = {path = "../fmm_ad" }
+nalgebra = "0.33"

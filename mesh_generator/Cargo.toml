@@ -1,0 +1,20 @@
+[package]
+name = "mesh_generator"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ndarray = {version = "0.15.6", features = ["rayon"]}
+libm = "0.2.11"
+ndarray-parallel = "0.9.1"
+ndarray-stats = {version = "0.5.1"}
+rayon = "1.10.0"
+rand = "0.9.0"
+queues = "1.1.0"
+num-complex = "0.4"
+structures = {path = "../structures" }
+problem_inputs = {path = "../problem_inputs" }
+linear_system_solver = {path = "../linear_system_solver" }
+gaussian_elimination = {path = "../gaussian_elimination" }
+spherical_harmonics_computations = {path = "../spherical_harmonics_computations" }
+dual_numbers = {path = "../dual_numbers" }
